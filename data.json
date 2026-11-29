@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28T14:58:56.999259+01:00",
+  "lastUpdated": "2026-11-29T15:01:10.852271+01:00",
   "source": "yfinance",
   "stocks": {
     "MSFT": {
@@ -17,7 +17,7 @@
       "metrics": {
         "pe": 25.72286,
         "fwdPe": 20.342325,
-        "peg": 1.56,
+        "peg": 1.55,
         "pb": 7.7796717,
         "evEbitda": 18.131,
         "fcfYield": 0.000818066954733497,
@@ -72,7 +72,7 @@
       "metrics": {
         "pe": 16.04371,
         "fwdPe": 9.06278,
-        "peg": 0.19,
+        "peg": 0.17,
         "pb": 13.604231,
         "evEbitda": 14.667,
         "fcfYield": 0.027310016079745147,
@@ -127,7 +127,7 @@
       "metrics": {
         "pe": 14.358224,
         "fwdPe": 17.97432,
-        "peg": 0.49,
+        "peg": 0.48,
         "pb": 5.125452,
         "evEbitda": 17.7,
         "fcfYield": -0.0003438984615420631,
@@ -182,7 +182,7 @@
       "metrics": {
         "pe": 30.22145,
         "fwdPe": 18.274603,
-        "peg": 34.33,
+        "peg": 34.68,
         "pb": 7.6883802,
         "evEbitda": 17.116,
         "fcfYield": 0.019470735101971875,
@@ -237,7 +237,7 @@
       "metrics": {
         "pe": 34.248142,
         "fwdPe": 21.22827,
-        "peg": 1.69,
+        "peg": 1.5,
         "pb": 20.80114,
         "evEbitda": 27.698,
         "fcfYield": 0.022467923879214202,
@@ -255,11 +255,11 @@
         "recommendationKey": "strong_buy",
         "dividendYield": 0.63
       },
-      "score": 84,
+      "score": 85,
       "scoreLabel": "Stark positiv",
       "subScores": {
         "Qualität/Moat": 96,
-        "Bewertung": 44,
+        "Bewertung": 45,
         "Wachstum": 100,
         "Bilanz": 97,
         "Analysten": 100
@@ -292,7 +292,7 @@
       "metrics": {
         "pe": 21.46,
         "fwdPe": 9.908944,
-        "peg": 0.36,
+        "peg": 0.39,
         "pb": 1.5441071,
         "evEbitda": 9.771,
         "fcfYield": 0.15400118483641198,
