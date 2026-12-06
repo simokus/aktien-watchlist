@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T15:06:38.628557+01:00",
+  "lastUpdated": "2026-12-06T15:15:54.053803+01:00",
   "source": "yfinance",
   "stocks": {
     "MSFT": {
@@ -16,7 +16,7 @@
       "profileUsed": "largecap",
       "metrics": {
         "pe": 23.486431,
-        "fwdPe": 18.592152,
+        "fwdPe": 18.573696,
         "peg": 1.48,
         "pb": 7.1032815,
         "evEbitda": 16.584,
@@ -125,8 +125,8 @@
       "summary": "Alphabet Inc. offers various products and platforms in the United States, Europe, the Middle East, Africa, the Asia-Pacific, Canada, and Latin America. It operates through Google Services, Google Cloud, and Other Bets segments. The Google Services segment provides products and services, including ad",
       "profileUsed": "largecap",
       "metrics": {
-        "pe": 14.802386,
-        "fwdPe": 18.52317,
+        "pe": 14.902873,
+        "fwdPe": 18.656136,
         "peg": 0.51,
         "pb": 5.3198752,
         "evEbitda": 18.391,
@@ -181,8 +181,8 @@
       "profileUsed": "largecap",
       "metrics": {
         "pe": 30.567472,
-        "fwdPe": 18.497656,
-        "peg": 34.73,
+        "fwdPe": 18.483837,
+        "peg": 35.15,
         "pb": 7.776408,
         "evEbitda": 17.272,
         "fcfYield": 0.019250328087537887,
@@ -235,9 +235,9 @@
       "summary": "ASML Holding N.V. provides lithography solutions for the development, production, marketing, sales, upgrading, and servicing of advanced semiconductor equipment systems. The company offers lithography, metrology, and inspection systems. It also provides extreme ultraviolet lithography systems; and d",
       "profileUsed": "largecap",
       "metrics": {
-        "pe": 38.449566,
-        "fwdPe": 21.8839,
-        "peg": 1.68,
+        "pe": 35.30589,
+        "fwdPe": 21.673662,
+        "peg": 1.64,
         "pb": 21.443579,
         "evEbitda": 28.574,
         "fcfYield": 0.021794796675829262,
@@ -259,7 +259,7 @@
       "scoreLabel": "Stark positiv",
       "subScores": {
         "Qualität/Moat": 96,
-        "Bewertung": 43,
+        "Bewertung": 44,
         "Wachstum": 100,
         "Bilanz": 97,
         "Analysten": 100
@@ -290,7 +290,7 @@
       "summary": "NCR Voyix Corporation provides digital commerce solutions for retail stores and restaurants in the United States, the Americas, the Asia Pacific, Europe, the Middle East, and Africa. The company operates through Retail and Restaurants segments. It offers application program interface connectivity to",
       "profileUsed": "smallcap",
       "metrics": {
-        "pe": 19.156864,
+        "pe": 19.54,
         "fwdPe": 9.022404,
         "peg": 0.35,
         "pb": 1.4059578,
