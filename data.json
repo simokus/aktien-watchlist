@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T22:49:01.874166+01:00",
+  "lastUpdated": "2026-12-12T21:30:52.222639+01:00",
   "source": "yfinance",
   "stocks": {
     "MSFT": {
@@ -85,10 +85,10 @@
         "beta": 2.318,
         "week52High": 243.37,
         "week52Low": 123.88,
-        "targetMean": 232.59729,
-        "analystCount": 59,
+        "targetMean": 233.15932,
+        "analystCount": 58,
         "recommendationKey": "buy",
-        "dividendYield": 0.8
+        "dividendYield": 0.78
       },
       "score": 91,
       "scoreLabel": "Stark positiv",
@@ -99,14 +99,14 @@
         "Bilanz": 92,
         "Analysten": 88
       },
-      "fairValue": 232.6,
-      "conservativeFairValue": 197.71,
-      "safetyMarginPct": 0.4517,
-      "buyZone": 197.71,
-      "sellThreshold": 267.49,
+      "fairValue": 233.16,
+      "conservativeFairValue": 198.19,
+      "safetyMarginPct": 0.453,
+      "buyZone": 198.19,
+      "sellThreshold": 268.13,
       "verdict": "KAUFEN",
       "dataFlags": [
-        "Analysten-Coverage voll (59)",
+        "Analysten-Coverage voll (58)",
         "Fairwert-Methode: Analysten-Kursziel"
       ],
       "stale": false,
@@ -143,7 +143,7 @@
         "targetMean": 392.16037,
         "analystCount": 55,
         "recommendationKey": "strong_buy",
-        "dividendYield": 0.32
+        "dividendYield": 0.33
       },
       "score": 74,
       "scoreLabel": "Positiv",
@@ -182,7 +182,7 @@
       "metrics": {
         "pe": 30.211071,
         "fwdPe": 18.281982,
-        "peg": 34.56,
+        "peg": 34.37,
         "pb": 7.6857395,
         "evEbitda": 16.964,
         "fcfYield": 0.019477424066594553,
@@ -198,7 +198,7 @@
         "targetMean": 89.48636,
         "analystCount": 22,
         "recommendationKey": "buy",
-        "dividendYield": 3.59
+        "dividendYield": 3.55
       },
       "score": 34,
       "scoreLabel": "Zurückhaltend",
@@ -253,7 +253,7 @@
         "targetMean": 2064.121,
         "analystCount": 33,
         "recommendationKey": "strong_buy",
-        "dividendYield": 0.63
+        "dividendYield": 0.62
       },
       "score": 85,
       "scoreLabel": "Stark positiv",
