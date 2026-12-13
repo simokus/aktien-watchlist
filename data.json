@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T21:30:52.222639+01:00",
+  "lastUpdated": "2026-12-13T20:48:03.445072+01:00",
   "source": "yfinance",
   "stocks": {
     "MSFT": {
@@ -17,9 +17,9 @@
       "metrics": {
         "pe": 22.959812,
         "fwdPe": 18.175276,
-        "peg": 1.51,
+        "peg": 1.39,
         "pb": 6.9440103,
-        "evEbitda": 16.281,
+        "evEbitda": 16.22,
         "fcfYield": 0.0009165154542982864,
         "roe": 0.34221,
         "grossMargin": 0.67657,
@@ -39,7 +39,7 @@
       "scoreLabel": "Positiv",
       "subScores": {
         "Qualität/Moat": 76,
-        "Bewertung": 56,
+        "Bewertung": 57,
         "Wachstum": 88,
         "Bilanz": 44,
         "Analysten": 100
@@ -72,9 +72,9 @@
       "metrics": {
         "pe": 13.6981735,
         "fwdPe": 7.658668,
-        "peg": 0.15,
+        "peg": 0.14,
         "pb": 11.507851,
-        "evEbitda": 12.145,
+        "evEbitda": 12.338,
         "fcfYield": 0.03212892063615777,
         "roe": 1.17364,
         "grossMargin": 0.74921,
@@ -94,7 +94,7 @@
       "scoreLabel": "Stark positiv",
       "subScores": {
         "Qualität/Moat": 100,
-        "Bewertung": 78,
+        "Bewertung": 77,
         "Wachstum": 100,
         "Bilanz": 92,
         "Analysten": 88
@@ -127,9 +127,9 @@
       "metrics": {
         "pe": 14.194826,
         "fwdPe": 17.449646,
-        "peg": 0.5,
+        "peg": 0.47,
         "pb": 5.0115576,
-        "evEbitda": 17.502,
+        "evEbitda": 17.295,
         "fcfYield": -0.00035171404246031466,
         "roe": 0.44286,
         "grossMargin": 0.60857,
@@ -182,9 +182,9 @@
       "metrics": {
         "pe": 30.211071,
         "fwdPe": 18.281982,
-        "peg": 34.37,
+        "peg": 34.74,
         "pb": 7.6857395,
-        "evEbitda": 16.964,
+        "evEbitda": 17.111,
         "fcfYield": 0.019477424066594553,
         "roe": 0.26244,
         "grossMargin": 0.45701998,
@@ -237,9 +237,9 @@
       "metrics": {
         "pe": 34.728416,
         "fwdPe": 21.319162,
-        "peg": 1.59,
+        "peg": 1.61,
         "pb": 21.092842,
-        "evEbitda": 27.39,
+        "evEbitda": 28.096,
         "fcfYield": 0.022157204935550606,
         "roe": 0.65636003,
         "grossMargin": 0.54337,
@@ -292,9 +292,9 @@
       "metrics": {
         "pe": 17.784313,
         "fwdPe": 8.375967,
-        "peg": 0.36,
+        "peg": 0.34,
         "pb": 1.3052237,
-        "evEbitda": 8.801,
+        "evEbitda": 8.954,
         "fcfYield": 0.18218662329686913,
         "roe": 0.0806,
         "grossMargin": 0.27763999,
