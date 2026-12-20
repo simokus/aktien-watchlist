@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T11:32:13.393547+01:00",
+  "lastUpdated": "2026-12-20T11:40:08.399242+01:00",
   "source": "yfinance",
   "stocks": {
     "MSFT": {
@@ -16,7 +16,7 @@
       "profileUsed": "largecap",
       "metrics": {
         "pe": 23.598642,
-        "fwdPe": 18.68098,
+        "fwdPe": 18.662437,
         "peg": 1.39,
         "pb": 7.1372194,
         "evEbitda": 16.662,
@@ -181,8 +181,8 @@
       "profileUsed": "largecap",
       "metrics": {
         "pe": 29.442904,
-        "fwdPe": 17.817133,
-        "peg": 33.62,
+        "fwdPe": 17.807701,
+        "peg": 33.86,
         "pb": 7.490317,
         "evEbitda": 16.764,
         "fcfYield": 0.019985590839310428,
@@ -249,7 +249,7 @@
         "earnGrowth": 1.359,
         "beta": 1.367,
         "week52High": 1741.0,
-        "week52Low": 886.0,
+        "week52Low": 893.2,
         "targetMean": 1989.3334,
         "analystCount": 33,
         "recommendationKey": "strong_buy",
@@ -290,7 +290,7 @@
       "summary": "NCR Voyix Corporation provides digital commerce solutions for retail stores and restaurants in the United States, the Americas, the Asia Pacific, Europe, the Middle East, and Africa. The company operates through Retail and Restaurants segments. It offers application program interface connectivity to",
       "profileUsed": "smallcap",
       "metrics": {
-        "pe": 16.509804,
+        "pe": 16.84,
         "fwdPe": 7.7757053,
         "peg": 0.31,
         "pb": 1.2116852,
