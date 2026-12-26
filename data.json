@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T12:59:37.978066+01:00",
+  "lastUpdated": "2026-12-26T12:31:06.109039+01:00",
   "source": "yfinance",
   "stocks": {
     "MSFT": {
@@ -17,7 +17,7 @@
       "metrics": {
         "pe": 24.354385,
         "fwdPe": 19.2601,
-        "peg": 1.45,
+        "peg": 1.48,
         "pb": 7.3657875,
         "evEbitda": 17.185,
         "fcfYield": 0.0008640342361436715,
@@ -125,8 +125,8 @@
       "summary": "Alphabet Inc. offers various products and platforms in the United States, Europe, the Middle East, Africa, the Asia-Pacific, Canada, and Latin America. It operates through Google Services, Google Cloud, and Other Bets segments. The Google Services segment provides products and services, including ad",
       "profileUsed": "largecap",
       "metrics": {
-        "pe": 15.153131,
-        "fwdPe": 19.02212,
+        "pe": 15.295562,
+        "fwdPe": 18.938486,
         "peg": 0.51,
         "pb": 5.460053,
         "evEbitda": 18.889,
@@ -235,9 +235,9 @@
       "summary": "ASML Holding N.V. provides lithography solutions for the development, production, marketing, sales, upgrading, and servicing of advanced semiconductor equipment systems. The company offers lithography, metrology, and inspection systems. It also provides extreme ultraviolet lithography systems; and d",
       "profileUsed": "largecap",
       "metrics": {
-        "pe": 36.598564,
+        "pe": 36.35792,
         "fwdPe": 22.3018,
-        "peg": 1.68,
+        "peg": 1.69,
         "pb": 22.082546,
         "evEbitda": 29.445,
         "fcfYield": 0.02116415505130981,
@@ -307,7 +307,7 @@
         "week52Low": 6.02,
         "targetMean": 13.125,
         "analystCount": 8,
-        "recommendationKey": "buy",
+        "recommendationKey": "none",
         "dividendYield": 0.0
       },
       "score": 47,
