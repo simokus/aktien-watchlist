@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T12:31:06.109039+01:00",
+  "lastUpdated": "2026-12-27T12:39:39.843940+01:00",
   "source": "yfinance",
   "stocks": {
     "MSFT": {
@@ -249,7 +249,7 @@
         "earnGrowth": 1.359,
         "beta": 1.367,
         "week52High": 1741.0,
-        "week52Low": 899.0,
+        "week52Low": 899.5,
         "targetMean": 1989.3334,
         "analystCount": 33,
         "recommendationKey": "strong_buy",
