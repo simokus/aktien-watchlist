@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T12:39:39.843940+01:00",
+  "lastUpdated": "2026-12-28T14:59:37.270679+01:00",
   "source": "yfinance",
   "stocks": {
     "MSFT": {
@@ -16,7 +16,7 @@
       "profileUsed": "largecap",
       "metrics": {
         "pe": 24.354385,
-        "fwdPe": 19.2601,
+        "fwdPe": 19.222055,
         "peg": 1.48,
         "pb": 7.3657875,
         "evEbitda": 17.185,
@@ -125,7 +125,7 @@
       "summary": "Alphabet Inc. offers various products and platforms in the United States, Europe, the Middle East, Africa, the Asia-Pacific, Canada, and Latin America. It operates through Google Services, Google Cloud, and Other Bets segments. The Google Services segment provides products and services, including ad",
       "profileUsed": "largecap",
       "metrics": {
-        "pe": 15.295562,
+        "pe": 15.311553,
         "fwdPe": 18.938486,
         "peg": 0.51,
         "pb": 5.460053,
@@ -171,21 +171,21 @@
       "ticker": "NESN.SW",
       "name": "NESTLE N",
       "currency": "CHF",
-      "price": 86.81,
-      "previousClose": 85.91,
-      "changePct": 1.05,
-      "marketCap": 223294406656,
+      "price": 87.21,
+      "previousClose": 86.81,
+      "changePct": 0.46,
+      "marketCap": 224323289088,
       "sector": "Consumer Defensive",
       "industry": "Packaged Foods",
       "summary": "Nestlé S.A., together with its subsidiaries, manufactures and distributes food and beverage, and nutritional science products in the United States, Brazil, Mexico, Greater China, the Philippines, India, the United Kingdom, France, Germany, Switzerland, and internationally. The company offers cereals",
       "profileUsed": "largecap",
       "metrics": {
-        "pe": 30.038061,
-        "fwdPe": 18.167664,
+        "pe": 30.17647,
+        "fwdPe": 18.251377,
         "peg": 34.54,
-        "pb": 7.6417255,
+        "pb": 7.6769366,
         "evEbitda": 17.033,
-        "fcfYield": 0.019589608398650243,
+        "fcfYield": 0.01949975859298328,
         "roe": 0.26244,
         "grossMargin": 0.45701998,
         "opMargin": 0.15484,
@@ -211,7 +211,7 @@
       },
       "fairValue": 90.17,
       "conservativeFairValue": 76.64,
-      "safetyMarginPct": 0.0372,
+      "safetyMarginPct": 0.0328,
       "buyZone": 67.63,
       "sellThreshold": 103.69,
       "verdict": "VERKAUFEN",
@@ -220,27 +220,27 @@
         "Fairwert-Methode: Analysten-Kursziel"
       ],
       "stale": false,
-      "priceTime": "2026-12-23T16:31:44Z"
+      "priceTime": "2026-12-28T13:44:25Z"
     },
     "ASML.AS": {
       "ticker": "ASML.AS",
       "name": "ASML HOLDING",
       "currency": "EUR",
-      "price": 1271.8,
-      "previousClose": 1262.2,
-      "changePct": 0.76,
-      "marketCap": 490174283776,
+      "price": 1258.8,
+      "previousClose": 1271.8,
+      "changePct": -1.02,
+      "marketCap": 485163859968,
       "sector": "Technology",
       "industry": "Semiconductor Equipment & Materials",
       "summary": "ASML Holding N.V. provides lithography solutions for the development, production, marketing, sales, upgrading, and servicing of advanced semiconductor equipment systems. The company offers lithography, metrology, and inspection systems. It also provides extreme ultraviolet lithography systems; and d",
       "profileUsed": "largecap",
       "metrics": {
-        "pe": 36.35792,
-        "fwdPe": 22.3018,
+        "pe": 35.98628,
+        "fwdPe": 22.073837,
         "peg": 1.69,
-        "pb": 22.082546,
+        "pb": 21.856825,
         "evEbitda": 29.445,
-        "fcfYield": 0.02116415505130981,
+        "fcfYield": 0.021382723240523826,
         "roe": 0.65636003,
         "grossMargin": 0.54337,
         "opMargin": 0.38551998,
@@ -266,7 +266,7 @@
       },
       "fairValue": 1989.33,
       "conservativeFairValue": 1690.93,
-      "safetyMarginPct": 0.3607,
+      "safetyMarginPct": 0.3672,
       "buyZone": 1690.93,
       "sellThreshold": 2287.73,
       "verdict": "KAUFEN",
@@ -275,7 +275,7 @@
         "Fairwert-Methode: Analysten-Kursziel"
       ],
       "stale": false,
-      "priceTime": "2026-12-24T13:00:07Z"
+      "priceTime": "2026-12-28T13:44:24Z"
     },
     "VYX": {
       "ticker": "VYX",
@@ -290,7 +290,7 @@
       "summary": "NCR Voyix Corporation provides digital commerce solutions for retail stores and restaurants in the United States, the Americas, the Asia Pacific, Europe, the Middle East, and Africa. The company operates through Retail and Restaurants segments. It offers application program interface connectivity to",
       "profileUsed": "smallcap",
       "metrics": {
-        "pe": 16.5,
+        "pe": 16.176472,
         "fwdPe": 7.6187134,
         "peg": 0.31,
         "pb": 1.1872212,
