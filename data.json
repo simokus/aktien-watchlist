@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T14:28:39.211822+01:00",
+  "lastUpdated": "2027-01-02T12:59:53.856840+01:00",
   "source": "yfinance",
   "stocks": {
     "MSFT": {
@@ -17,7 +17,7 @@
       "metrics": {
         "pe": 23.867954,
         "fwdPe": 18.875416,
-        "peg": 1.46,
+        "peg": 1.45,
         "pb": 7.2186704,
         "evEbitda": 16.848,
         "fcfYield": 0.0008816433408333391,
@@ -237,7 +237,7 @@
       "metrics": {
         "pe": 36.883934,
         "fwdPe": 22.624453,
-        "peg": 1.72,
+        "peg": 1.71,
         "pb": 22.402027,
         "evEbitda": 29.881,
         "fcfYield": 0.020862327032018763,
@@ -249,7 +249,7 @@
         "earnGrowth": 1.359,
         "beta": 1.367,
         "week52High": 1741.0,
-        "week52Low": 919.2,
+        "week52Low": 1007.4,
         "targetMean": 1989.3334,
         "analystCount": 33,
         "recommendationKey": "strong_buy",
